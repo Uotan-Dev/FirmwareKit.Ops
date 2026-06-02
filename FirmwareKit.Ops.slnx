@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FirmwareKit.Ops/FirmwareKit.Ops.csproj" />
+  <Project Path="FirmwareKit.Ops.CLI/FirmwareKit.Ops.CLI.csproj" />
+  <Project Path="FirmwareKit.Ops.Tests/FirmwareKit.Ops.Tests.csproj" />
+</Solution>
